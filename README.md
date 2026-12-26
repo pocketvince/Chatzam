@@ -33,3 +33,7 @@ Logo: https://openai.com/dall-e-2
 ## Extra info
 I had already explored Librosa to create MP3adcleaner
 Here I simply tried to see if it was possible to create a "Shazam" in command-line and decentralized.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
